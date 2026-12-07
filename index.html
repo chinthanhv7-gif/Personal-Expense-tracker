@@ -22,7 +22,36 @@
                 <h3>Total Balance</h3>
                 <h2 id="balance">₹0</h2>
             </div>
+         <section class="monthly-report">
 
+    <h2>Monthly Expense Report</h2>
+
+    <input type="month" id="month-filter">
+
+    <div class="dashboard">
+
+        <div class="card">
+            <h3>Monthly Income</h3>
+            <h2 id="monthly-income">₹0</h2>
+        </div>
+
+        <div class="card">
+            <h3>Monthly Expenses</h3>
+            <h2 id="monthly-expense">₹0</h2>
+        </div>
+
+        <div class="card">
+            <h3>Monthly Balance</h3>
+            <h2 id="monthly-balance">₹0</h2>
+        </div>
+
+    </div>
+
+    <h3>Category-wise Expenses</h3>
+
+    <div id="category-chart"></div>
+
+</section>
             <div class="card">
                 <h3>Total Income</h3>
                 <h2 id="income">₹0</h2>
@@ -52,6 +81,7 @@
                        min="0.01"
                        step="0.01"
                        required>
+                <input type="date" id="date" required>
 
                 <select id="type">
                     <option value="income">Income</option>
@@ -73,7 +103,21 @@
         </section>
 
         <!-- Transaction History -->
+
         <section class="history">
+    <h2>Transaction History</h2>
+<button id="export-btn">
+    Download Expense Report
+</button>
+    <select id="filter">
+        <option value="all">All Categories</option>
+        <option value="Food">Food</option>
+        <option value="Travel">Travel</option>
+        <option value="Shopping">Shopping</option>
+        <option value="Education">Education</option>
+        <option value="Salary">Salary</option>
+        <option value="Other">Other</option>
+    </select>
             <h2>Transaction History</h2>
 
             <ul id="transaction-list">
